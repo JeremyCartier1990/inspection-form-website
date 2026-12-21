@@ -1,3 +1,4 @@
+import { issueNoun, primaryIssue } from "./funnel";
 import type { LeadFormState } from "./types";
 
 export type ProgramCard = {
@@ -199,12 +200,13 @@ export function qualifyLead(form: LeadFormState): QualificationResult {
     });
   }
 
+  const issue = issueNoun(primaryIssue(form));
   const headline =
     notes.some((note) => note.tone === "strong")
-      ? "Your answers point to coverage and programs worth reviewing now."
+      ? `Your ${issue} answers point to coverage and programs worth reviewing now.`
       : notes.some((note) => note.tone === "gap")
-        ? "We flagged a possible coverage gap and the programs that may still help."
-        : "Here is what your answers suggest for coverage and local programs.";
+        ? `We flagged a possible coverage gap for this ${issue} and the programs that may still help.`
+        : `Here is what your ${issue} answers suggest for coverage and local programs.`;
 
   return {
     headline,

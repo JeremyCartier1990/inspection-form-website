@@ -118,31 +118,31 @@ const FAQS = [
 export function LandingSections() {
   return (
     <>
-      <section className="mx-auto max-w-5xl px-4 py-10" aria-labelledby="risk-heading">
-        <h2 id="risk-heading" className="font-heading text-2xl font-semibold text-primary">
+      <section className="mx-auto max-w-6xl px-4 py-8" aria-labelledby="risk-heading">
+        <h2 id="risk-heading" className="font-heading text-3xl font-semibold text-primary">
           Foundation problems do not fix themselves.
         </h2>
-        <p className="mt-2 max-w-2xl text-muted">
+        <p className="mt-3 max-w-2xl text-base leading-7 text-muted">
           Soil keeps moving and water keeps finding the cracks. What starts as a hairline crack can
           turn into damage throughout the house.
         </p>
-        <div className="mt-6 grid gap-4 md:grid-cols-3">
+        <div className="mt-8 grid gap-4 md:grid-cols-3">
           {RISK_STAGES.map((stage) => (
-            <article key={stage.label} className="rounded-2xl bg-card p-5 shadow-sm ring-1 ring-line">
+            <article key={stage.label} className="rounded-3xl bg-card p-5 shadow-[0_10px_24px_rgba(18,32,51,0.05)] ring-1 ring-line">
               <p className="text-sm font-semibold text-accent">{stage.label}</p>
               <h3 className="mt-1 font-heading text-lg font-semibold text-primary">{stage.title}</h3>
-              <p className="mt-2 text-sm leading-6 text-muted">{stage.description}</p>
+              <p className="mt-2 text-base leading-7 text-muted">{stage.description}</p>
             </article>
           ))}
         </div>
-        <div className="mt-6 rounded-2xl bg-sand p-5">
+        <div className="mt-6 rounded-3xl bg-sand p-5">
           <div className="flex items-start gap-3">
             <ShieldOff className="mt-1 h-5 w-5 text-accent" aria-hidden />
             <div>
               <h3 className="font-heading font-semibold text-primary">
                 Foundation cracks usually are not covered by insurance.
               </h3>
-              <p className="mt-2 text-sm leading-6 text-muted">
+              <p className="mt-2 text-base leading-7 text-muted">
                 Most homeowners policies exclude settling, cracking, and wear and tear. Sudden covered
                 losses and retrofit programs are a different conversation. Our in-house insurance
                 broker and contractor review both with you.
@@ -152,25 +152,25 @@ export function LandingSections() {
         </div>
       </section>
 
-      <section className="mx-auto max-w-5xl px-4 py-6" aria-labelledby="damage-heading">
-        <h2 id="damage-heading" className="font-heading text-2xl font-semibold text-primary">
+      <section className="mx-auto max-w-6xl px-4 py-8" aria-labelledby="damage-heading">
+        <h2 id="damage-heading" className="font-heading text-3xl font-semibold text-primary">
           What an untreated foundation does to the rest of your house
         </h2>
-        <div className="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+        <div className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
           {DAMAGE_CARDS.map((card) => {
             const Icon = card.icon;
             return (
-              <article key={card.title} className="rounded-2xl bg-card p-5 shadow-sm ring-1 ring-line">
+              <article key={card.title} className="rounded-3xl bg-card p-5 shadow-[0_10px_24px_rgba(18,32,51,0.05)] ring-1 ring-line">
                 <Icon className="h-5 w-5 text-trust" aria-hidden />
                 <h3 className="mt-3 font-heading font-semibold text-primary">{card.title}</h3>
-                <p className="mt-2 text-sm leading-6 text-muted">{card.description}</p>
+                <p className="mt-2 text-base leading-7 text-muted">{card.description}</p>
               </article>
             );
           })}
         </div>
-        <div className="mt-6 rounded-2xl bg-trust-soft p-5">
+        <div className="mt-6 rounded-3xl bg-trust-soft p-5">
           <h3 className="font-heading font-semibold text-primary">Many foundation cracks can be repaired.</h3>
-          <p className="mt-2 text-sm leading-6 text-muted">
+          <p className="mt-2 text-base leading-7 text-muted">
             Not every crack means a major job. Caught early, many cracks can be repaired without a
             full foundation replacement. Our licensed California contractor inspects the home and
             gives you a clear professional opinion.
@@ -178,11 +178,11 @@ export function LandingSections() {
         </div>
       </section>
 
-      <section className="mx-auto max-w-5xl px-4 py-10" aria-labelledby="trust-heading">
-        <h2 id="trust-heading" className="font-heading text-2xl font-semibold text-primary">
+      <section className="mx-auto max-w-6xl px-4 py-8" aria-labelledby="trust-heading">
+        <h2 id="trust-heading" className="font-heading text-3xl font-semibold text-primary">
           One team, under one roof
         </h2>
-        <div className="mt-6 grid gap-4 md:grid-cols-3">
+        <div className="mt-8 grid gap-4 md:grid-cols-3">
           {[
             {
               title: "Licensed California contractor",
@@ -197,25 +197,25 @@ export function LandingSections() {
               body: "We verify grant and rehab eligibility and file the applications for you.",
             },
           ].map((item) => (
-            <article key={item.title} className="rounded-2xl bg-card p-5 shadow-sm ring-1 ring-line">
+            <article key={item.title} className="rounded-3xl bg-card p-5 shadow-[0_10px_24px_rgba(18,32,51,0.05)] ring-1 ring-line">
               <h3 className="font-heading font-semibold text-primary">{item.title}</h3>
-              <p className="mt-2 text-sm leading-6 text-muted">{item.body}</p>
+              <p className="mt-2 text-base leading-7 text-muted">{item.body}</p>
             </article>
           ))}
         </div>
       </section>
 
-      <section className="mx-auto max-w-5xl px-4 py-6 pb-12" aria-labelledby="faq-heading">
-        <h2 id="faq-heading" className="font-heading text-2xl font-semibold text-primary">
+      <section className="mx-auto max-w-6xl px-4 py-8 pb-14" aria-labelledby="faq-heading">
+        <h2 id="faq-heading" className="font-heading text-3xl font-semibold text-primary">
           Frequently asked questions
         </h2>
-        <div className="mt-6 space-y-3">
+        <div className="mt-8 space-y-3">
           {FAQS.map((faq) => (
-            <details key={faq.question} className="rounded-2xl bg-card p-5 shadow-sm ring-1 ring-line">
-              <summary className="min-h-11 cursor-pointer font-heading font-semibold text-primary">
+            <details key={faq.question} className="rounded-3xl bg-card p-5 shadow-[0_10px_24px_rgba(18,32,51,0.05)] ring-1 ring-line">
+              <summary className="min-h-11 cursor-pointer font-heading text-lg font-semibold text-primary">
                 {faq.question}
               </summary>
-              <p className="mt-2 text-sm leading-6 text-muted">{faq.answer}</p>
+              <p className="mt-2 text-base leading-7 text-muted">{faq.answer}</p>
             </details>
           ))}
         </div>

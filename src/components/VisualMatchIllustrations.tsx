@@ -2,8 +2,8 @@ import type { ReactNode } from "react";
 
 type IllustrationProps = { className?: string };
 
-const WARN = "#c4622d";
-const WATER = "#2f7a72";
+const WARN = "#d4532b";
+const WATER = "#0e7c74";
 const MOLD = "#3d4a3a";
 
 const Frame = ({ className, children }: IllustrationProps & { children: ReactNode }) => (
@@ -50,7 +50,7 @@ export const MushroomGrowth = ({ className }: IllustrationProps) => (
     <path d="M48 58 v-10" strokeWidth={3} />
     <ellipse cx="48" cy="42" rx="14" ry="8" fill={WARN} stroke={WARN} />
     <path d="M86 58 v-16" strokeWidth={3} />
-    <ellipse cx="86" cy="34" rx="18" ry="10" fill="#a84f22" stroke="#a84f22" />
+    <ellipse cx="86" cy="34" rx="18" ry="10" fill="#b84320" stroke="#b84320" />
     <path d="M118 58 v-8" strokeWidth={3} />
     <ellipse cx="118" cy="46" rx="11" ry="7" fill={WARN} stroke={WARN} />
   </Frame>
