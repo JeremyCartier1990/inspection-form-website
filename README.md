@@ -2,6 +2,8 @@
 
 Mobile-first California homeowner coverage checker. One organization: licensed California contractor, in-house insurance broker, and local program team.
 
+The homepage is a dynamic single-page funnel. Homeowners pick one primary issue, then only see follow-up questions that match that issue.
+
 ## Local development
 
 ```bash
@@ -28,4 +30,5 @@ Non-production requests may also send `x-dry-run: 1` to `/api/lead`.
 - `npm run dev` — local server
 - `npm run build` — production build
 - `npm run typecheck` — TypeScript
-- `npm run test:e2e` — Playwright mobile flow
+- `npm run lint` — ESLint
+- `npm run test:e2e` — Playwright mobile and desktop funnel checks

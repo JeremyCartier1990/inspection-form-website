@@ -87,7 +87,7 @@ export function PlacesAddressFields({ value, onChange }: Props) {
   return (
     <div className="space-y-4">
       <div>
-        <label htmlFor="street" className="mb-1 block text-sm font-semibold text-primary">
+        <label htmlFor="street" className="mb-1 block text-base font-semibold text-primary">
           Street address
         </label>
         <input
@@ -97,18 +97,18 @@ export function PlacesAddressFields({ value, onChange }: Props) {
           autoComplete="street-address"
           value={value.street}
           onChange={(event) => update({ street: event.target.value })}
-          className="min-h-11 w-full rounded-xl border border-line bg-white px-3 text-base"
+          className="min-h-12 w-full rounded-2xl border border-line bg-white px-4 text-base"
           placeholder={apiKey ? "Start typing your California address" : "123 Main St"}
         />
         {!apiKey ? (
-          <p className="mt-1 text-sm text-muted">
+          <p className="mt-1 text-base text-muted">
             Address lookup is unavailable in this environment, so enter the street, city, state, and ZIP manually.
           </p>
         ) : null}
       </div>
       <div className="grid gap-4 sm:grid-cols-3">
         <div className="sm:col-span-1">
-          <label htmlFor="city" className="mb-1 block text-sm font-semibold text-primary">
+          <label htmlFor="city" className="mb-1 block text-base font-semibold text-primary">
             City
           </label>
           <input
@@ -117,11 +117,11 @@ export function PlacesAddressFields({ value, onChange }: Props) {
             autoComplete="address-level2"
             value={value.city}
             onChange={(event) => update({ city: event.target.value })}
-            className="min-h-11 w-full rounded-xl border border-line bg-white px-3 text-base"
+            className="min-h-12 w-full rounded-2xl border border-line bg-white px-4 text-base"
           />
         </div>
         <div>
-          <label htmlFor="state" className="mb-1 block text-sm font-semibold text-primary">
+          <label htmlFor="state" className="mb-1 block text-base font-semibold text-primary">
             State
           </label>
           <input
@@ -130,11 +130,11 @@ export function PlacesAddressFields({ value, onChange }: Props) {
             autoComplete="address-level1"
             value={value.state}
             onChange={(event) => update({ state: event.target.value.toUpperCase().slice(0, 2) })}
-            className="min-h-11 w-full rounded-xl border border-line bg-white px-3 text-base"
+            className="min-h-12 w-full rounded-2xl border border-line bg-white px-4 text-base"
           />
         </div>
         <div>
-          <label htmlFor="zip" className="mb-1 block text-sm font-semibold text-primary">
+          <label htmlFor="zip" className="mb-1 block text-base font-semibold text-primary">
             ZIP
           </label>
           <input
@@ -144,7 +144,7 @@ export function PlacesAddressFields({ value, onChange }: Props) {
             inputMode="numeric"
             value={value.zip}
             onChange={(event) => update({ zip: event.target.value.replace(/\D/g, "").slice(0, 5) })}
-            className="min-h-11 w-full rounded-xl border border-line bg-white px-3 text-base"
+            className="min-h-12 w-full rounded-2xl border border-line bg-white px-4 text-base"
           />
         </div>
       </div>

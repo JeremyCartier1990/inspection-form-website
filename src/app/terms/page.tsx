@@ -9,8 +9,8 @@ export default function TermsPage() {
   return (
     <article className="mx-auto max-w-3xl px-4 py-10">
       <h1 className="font-heading text-3xl font-semibold text-primary">Terms of Use</h1>
-      <p className="mt-2 text-sm text-muted">Last updated: December 20, 2026</p>
-      <div className="mt-6 space-y-4 text-sm leading-7 text-muted">
+      <p className="mt-2 text-base text-muted">Last updated: December 20, 2026</p>
+      <div className="mt-6 space-y-4 text-base leading-7 text-muted">
         <p>
           These terms govern your use of the Home Coverage Checker website and coverage checker.
           Home Coverage Checker is one organization: a licensed California contractor, in-house

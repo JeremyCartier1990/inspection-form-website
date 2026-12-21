@@ -9,8 +9,8 @@ export default function PrivacyPage() {
   return (
     <article className="mx-auto max-w-3xl px-4 py-10">
       <h1 className="font-heading text-3xl font-semibold text-primary">Privacy Policy</h1>
-      <p className="mt-2 text-sm text-muted">Last updated: December 20, 2026</p>
-      <div className="mt-6 space-y-4 text-sm leading-7 text-muted">
+      <p className="mt-2 text-base text-muted">Last updated: December 20, 2026</p>
+      <div className="mt-6 space-y-4 text-base leading-7 text-muted">
         <p>
           Home Coverage Checker is an independent California homeowner brand. This policy explains
           how we collect, use, and share information when you use this website or submit the coverage

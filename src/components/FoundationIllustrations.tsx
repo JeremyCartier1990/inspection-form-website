@@ -5,8 +5,8 @@ import type { ReactNode } from "react";
 
 type IllustrationProps = { className?: string };
 
-const WARN = "#c4622d";
-const WATER = "#2f7a72";
+const WARN = "#d4532b";
+const WATER = "#0e7c74";
 
 const Frame = ({ className, children }: IllustrationProps & { children: ReactNode }) => (
   <svg viewBox="0 0 160 90" fill="none" strokeLinecap="round" strokeLinejoin="round" aria-hidden className={className}>
